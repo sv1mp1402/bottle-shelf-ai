@@ -1,0 +1,43 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Dataset
+dataset/
+dataset_bottle/
+
+# Training results and checkpoints
+runs/
+
+# Temporary results
+results/*
+!results/.gitkeep
+
+# Test images
+test_images/
+
+# Python environments
+.python-version
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+# Pretrained YOLO model
+yolo26n.pt
